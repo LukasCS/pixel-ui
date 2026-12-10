@@ -1,0 +1,10 @@
+@import "tailwindcss" source(none);
+@plugin "../src/index.js";
+@source "../site/index.html";
+@source "./app.js";
+
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("fonts/press-start-2p-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}

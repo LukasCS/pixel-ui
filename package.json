@@ -1,0 +1,35 @@
+{
+  "name": "tailwind-pixel-ui",
+  "version": "1.0.0",
+  "description": "A Tailwind CSS plugin with 50 retro-game components drawn in pure CSS.",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node tools/build_site.mjs",
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "tailwindcss",
+    "tailwind-plugin",
+    "pixel-art",
+    "retro",
+    "game-ui"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource/press-start-2p": "^5.3.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./themes": "./src/themes.js",
+    "./catalog": "./src/catalog.js"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "tailwindcss": ">=4"
+  }
+}
